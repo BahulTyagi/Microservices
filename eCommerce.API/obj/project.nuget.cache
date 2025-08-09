@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/8lhXgsg/wU=",
+  "success": true,
+  "projectFilePath": "D:\\Git\\MicroServices\\eCommerce.API\\eCommerce.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BAHULTYAGI\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\BAHULTYAGI\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
