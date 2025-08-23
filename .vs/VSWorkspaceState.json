@@ -1,6 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\eCommerce.API",
+    "\\eCommerce.Core"
   ],
   "PreviewInSolutionExplorer": false
 }

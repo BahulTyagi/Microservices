@@ -1,0 +1,13 @@
+D:\Git\MicroServices\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.deps.json
+D:\Git\MicroServices\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.dll
+D:\Git\MicroServices\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.AssemblyReference.cache
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfoInputs.cache
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfo.cs
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.sourcelink.json
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.dll
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\refint\DataAccessLayer.dll
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.pdb
+D:\Git\MicroServices\DataAccessLayer\obj\Debug\net8.0\ref\DataAccessLayer.dll
