@@ -1,0 +1,13 @@
+D:\Git\MicroServices\eCommerce.Core\bin\Release\net8.0\eCommerce.Core.deps.json
+D:\Git\MicroServices\eCommerce.Core\bin\Release\net8.0\eCommerce.Core.dll
+D:\Git\MicroServices\eCommerce.Core\bin\Release\net8.0\eCommerce.Core.pdb
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.csproj.AssemblyReference.cache
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.AssemblyInfoInputs.cache
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.AssemblyInfo.cs
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.csproj.CoreCompileInputs.cache
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.sourcelink.json
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.dll
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\refint\eCommerce.Core.dll
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\eCommerce.Core.pdb
+D:\Git\MicroServices\eCommerce.Core\obj\Release\net8.0\ref\eCommerce.Core.dll

@@ -1,30 +1,41 @@
-# See https://aka.ms/customizecontainer to learn how to customize your debug container and how Visual Studio uses this Dockerfile to build your images for faster debugging.
-
-# This stage is used when running from VS in fast mode (Default for Debug configuration)
+# Base image (runtime only)
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
 USER $APP_UID
 WORKDIR /app
-EXPOSE 8080
-EXPOSE 8081
+EXPOSE 9090
+EXPOSE 9091
 
-
-# This stage is used to build the service project
+# Build image
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["eCommerce.API.csproj", "."]
-RUN dotnet restore "./eCommerce.API.csproj"
-COPY . .
-WORKDIR "/src/."
-RUN dotnet build "./eCommerce.API.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
-# This stage is used to publish the service project to be copied to the final stage
+# Copy project files
+COPY ["eCommerce.API/eCommerce.API.csproj", "eCommerce.API/"]
+COPY ["eCommerce.Core/eCommerce.Core.csproj", "eCommerce.Core/"]
+COPY ["eCommerce.Infrastructure/eCommerce.Infrastructure.csproj", "eCommerce.Infrastructure/"]
+COPY ["eCommerce.API/eCommerce.API.sln", "eCommerce.API/"]
+
+# Restore dependencies at solution level
+RUN dotnet restore "eCommerce.API/eCommerce.API.sln"
+
+# Copy everything else
+COPY . .
+
+# Build solution
+WORKDIR "/src/eCommerce.API"
+RUN dotnet build "eCommerce.API.sln" -c $BUILD_CONFIGURATION -o /app/build
+
+# Publish
 FROM build AS publish
 ARG BUILD_CONFIGURATION=Release
-RUN dotnet publish "./eCommerce.API.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
+WORKDIR "/src/eCommerce.API"
+RUN dotnet publish "eCommerce.API.sln" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
 
-# This stage is used in production or when running from VS in regular mode (Default when not using the Debug configuration)
+# Final runtime image
 FROM base AS final
 WORKDIR /app
 COPY --from=publish /app/publish .
+ENV POSTGRES_PASSWORD=admin
+ENV POSTGRES_HOST=localhost
 ENTRYPOINT ["dotnet", "eCommerce.API.dll"]

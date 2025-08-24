@@ -16,9 +16,9 @@ public class DapperDbContext
         _configuration = configuration ?? throw new ArgumentNullException(nameof(configuration));
        
         string? connectionString = _configuration.GetConnectionString("PostgreSqlConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
-
+        connectionString.Replace("$POSTGRES_HOST", Environment.GetEnvironmentVariable("POSTGRES_HOST")).Replace("$POSTGRES_PASSWORD", Environment.GetEnvironmentVariable("POSTGRES_PASSWORD"));
         //_connection=new NpgsqlConnection(connectionString);
-        DbConnection=new NpgsqlConnection(connectionString);
+        DbConnection =new NpgsqlConnection(connectionString);
 
         // Initialize the database connection here
         // For example, using Npgsql for PostgreSQL:

@@ -1,0 +1,16 @@
+D:\Git\MicroServices\eCommerce.Infrastructure\bin\Release\net8.0\eCommerce.Infrastructure.deps.json
+D:\Git\MicroServices\eCommerce.Infrastructure\bin\Release\net8.0\eCommerce.Infrastructure.dll
+D:\Git\MicroServices\eCommerce.Infrastructure\bin\Release\net8.0\eCommerce.Infrastructure.pdb
+D:\Git\MicroServices\eCommerce.Infrastructure\bin\Release\net8.0\eCommerce.Core.dll
+D:\Git\MicroServices\eCommerce.Infrastructure\bin\Release\net8.0\eCommerce.Core.pdb
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.csproj.AssemblyReference.cache
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.AssemblyInfoInputs.cache
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.AssemblyInfo.cs
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.sourcelink.json
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerc.0C272DDA.Up2Date
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.dll
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\refint\eCommerce.Infrastructure.dll
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\eCommerce.Infrastructure.pdb
+D:\Git\MicroServices\eCommerce.Infrastructure\obj\Release\net8.0\ref\eCommerce.Infrastructure.dll

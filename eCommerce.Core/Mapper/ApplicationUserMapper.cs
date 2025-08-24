@@ -17,7 +17,7 @@ namespace eCommerce.Core.Mapper
                 .ForMember(dest => dest.userId, opt => opt.MapFrom(src => src.id))
                 .ForMember(dest => dest.Email, opt => opt.MapFrom(src => src.Email))
                 .ForMember(dest => dest.Name, opt => opt.MapFrom(src => src.Name))
-                .ForMember(dest => dest.Succeess, opt => opt.Ignore())
+                .ForMember(dest => dest.Success, opt => opt.Ignore())
                 .ForMember(dest => dest.Token, opt => opt.Ignore());
         }
     }

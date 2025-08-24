@@ -21,10 +21,23 @@ public static class DependencyInjection
         // Example: services.AddScoped<IYourRepository, YourRepository>();
 
         // services.AddScoped<IUnitOfWork, UnitOfWork>();  
+
+        //string connectionString = config.GetConnectionString("DefaultConnection")!;
+
+        //connectionString = connectionString.Replace("$MYSQL_HOST", Environment.GetEnvironmentVariable("MYSQL_HOST"))
+        //                .Replace("$MYSQL_PASSWORD", Environment.GetEnvironmentVariable("MYSQL_PASSWORD"));
+        string connectionString = config.GetConnectionString("DefaultConnection")!;
+
+        connectionString = connectionString
+            .Replace("$MYSQL_HOST", Environment.GetEnvironmentVariable("MYSQL_HOST"))
+            .Replace("$MYSQL_USER", Environment.GetEnvironmentVariable("MYSQL_USER"))
+            .Replace("$MYSQL_PASSWORD", Environment.GetEnvironmentVariable("MYSQL_PASSWORD"))
+            .Replace("$MYSQL_DATABASE", Environment.GetEnvironmentVariable("MYSQL_DATABASE"));
+
         services.AddScoped<IProductsRepository, ProductsRepository>();
         services.AddDbContext<ApplicationDbContext>(options =>
          {
-             options.UseMySQL(config.GetConnectionString("DefaultConnection")!);
+             options.UseMySQL(connectionString);
 
          });
         return services;

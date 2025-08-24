@@ -28,7 +28,7 @@ namespace eCommerce.Core.Repository
         {
             user.id = Guid.NewGuid(); // Assign a new GUID to the user
 
-            string query = "INSERT INTO public.\"Users\"(\"UserId\",\"Email\",\"PersonName\",\"Gender\",\"Password\") VALUES (@id, @Email, @Name, @Gender, @Password)";
+            string query = "INSERT INTO public.\"Users\"(\"UserID\",\"Email\",\"PersonName\",\"Gender\",\"Password\") VALUES (@id, @Email, @Name, @Gender, @Password)";
 
             int rowAffected = await _dbContext.DbConnection.ExecuteAsync(query, user);
 

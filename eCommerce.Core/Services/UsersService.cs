@@ -21,7 +21,7 @@ internal class UsersService : IUsersService
         _mapper = mapper;
     }
 
-    public async Task<AuthenticationResponse> RegisterUser(RegisterRequest rg)
+    public async Task<AuthenticationResponse?> RegisterUser(RegisterRequest rg)
     {
 
         ApplicationUser user = new ApplicationUser()
@@ -36,7 +36,7 @@ internal class UsersService : IUsersService
         ApplicationUser? user1 = await _userRepository.AddUser(user);
 
         if (user1 is not null)
-            return _mapper.Map<AuthenticationResponse>(user1) with { Succeess=true, Token="token"};
+            return _mapper.Map<AuthenticationResponse>(user1) with { Success=true, Token="token"};
         //return new AuthenticationResponse(user.id, user.Email, user.Name, "token", Succeess: true);
         else
             return null;
@@ -46,7 +46,7 @@ internal class UsersService : IUsersService
         ApplicationUser? user = await _userRepository.GetUserByEmailAndPassword(lg.Email, lg.Password);
 
         if (user is not null)
-            return _mapper.Map<AuthenticationResponse>(user) with { Succeess= true, Token="token"};
+            return _mapper.Map<AuthenticationResponse>(user) with { Success = true, Token="token"};
         //return new AuthenticationResponse(user.id, user.Email, user.Name, "token", Succeess: true);
         else
             return null;

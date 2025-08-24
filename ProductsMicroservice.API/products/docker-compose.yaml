@@ -1,0 +1,71 @@
+version: "3.8"
+services:
+  mysql-container:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: ecommerceproductsdatabase   # optional: creates DB automatically
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql-init:/docker-entrypoint-initdb.d
+    networks:
+      - ecommerce-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-padmin"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  products-microservice:
+    image: bahultyagi/ecommerce-products-microservice:v1.0
+    environment:
+      MYSQL_HOST: mysql-container
+      MYSQL_USER: root
+      MYSQL_PASSWORD: admin
+      MYSQL_DATABASE: ecommerceproductsdatabase
+    ports:
+      - "8080:8080"
+    networks:
+      - ecommerce-network
+    depends_on:
+      mysql-container:
+        condition: service_healthy
+
+  postgres-container:
+    image: postgres:16.1
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: ecommerceusers
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres-init:/docker-entrypoint-initdb.d
+    networks:
+      - ecommerce-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ecommerceusers"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  users-microservice:
+    image: bahultyagi/ecommerce-users-microservice:v1.0
+    environment:
+      POSTGRES_HOST: postgres-container
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: ecommerceusers
+      ConnectionStrings__PostgreSqlConnection: "Host=postgres-container;Port=5432;Database=ecommerceusers;Username=postgres;Password=admin"
+    ports:
+      - "9090:9090"
+    networks:
+      - ecommerce-network
+    depends_on:
+      postgres-container:
+        condition: service_healthy
+
+networks:
+  ecommerce-network:
+    driver: bridge

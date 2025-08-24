@@ -3,6 +3,29 @@
   "WorkspaceRootPath": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{453BAC66-D2EC-4526-933F-A861E87B5859}|..\\DataAccessLayer\\DataAccessLayer.csproj|d:\\git\\microservices\\dataaccesslayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|d:\\git\\microservices\\productsmicroservice.api\\dataaccesslayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|solutionrelative:dataaccesslayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|d:\\git\\microservices\\productsmicroservice.api\\businesslogiclayer\\obj\\release\\net8.0\\businesslogiclayer.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|solutionrelative:businesslogiclayer\\obj\\release\\net8.0\\businesslogiclayer.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|d:\\git\\microservices\\productsmicroservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|d:\\git\\microservices\\productsmicroservice.api\\dataaccesslayer\\obj\\release\\net8.0\\.netcoreapp,version=v8.0.assemblyattributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|solutionrelative:dataaccesslayer\\obj\\release\\net8.0\\.netcoreapp,version=v8.0.assemblyattributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|d:\\git\\microservices\\productsmicroservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CA4FCE87-05EB-41B7-BF87-EC67281AE183}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\git\\microservices\\businesslogiclayer\\services\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -20,9 +43,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{CA4FCE87-05EB-41B7-BF87-EC67281AE183}|..\\BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\git\\microservices\\businesslogiclayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{453BAC66-D2EC-4526-933F-A861E87B5859}|..\\DataAccessLayer\\DataAccessLayer.csproj|d:\\git\\microservices\\dataaccesslayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D68DFC0-F892-4575-B2E2-024A1BBD49EC}|ProductsMicroservice.API.csproj|d:\\git\\microservices\\productsmicroservice.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -73,11 +93,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\DataAccessLayer\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DependencyInjection.cs",
+              "ToolTip": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\DataAccessLayer\\DependencyInjection.cs",
+              "RelativeToolTip": "DataAccessLayer\\DependencyInjection.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T23:00:33.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\DataAccessLayer\\obj\\Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\obj\\Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ToolTip": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\DataAccessLayer\\obj\\Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "DataAccessLayer\\obj\\Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T22:58:16.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BusinessLogicLayer.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\BusinessLogicLayer\\obj\\Release\\net8.0\\BusinessLogicLayer.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\obj\\Release\\net8.0\\BusinessLogicLayer.AssemblyInfo.cs",
+              "ToolTip": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\BusinessLogicLayer\\obj\\Release\\net8.0\\BusinessLogicLayer.AssemblyInfo.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\obj\\Release\\net8.0\\BusinessLogicLayer.AssemblyInfo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAhwAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T22:57:54.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T21:27:27.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServices\\DataAccessLayer\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\DependencyInjection.cs",
+              "ToolTip": "D:\\Git\\MicroServices\\DataAccessLayer\\DependencyInjection.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\DependencyInjection.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwCYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T19:44:47.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-23T20:06:06.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "ProductsRepository.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\DataAccessLayer\\Repositories\\ProductsRepository.cs",
               "RelativeDocumentMoniker": "..\\DataAccessLayer\\Repositories\\ProductsRepository.cs",
@@ -85,12 +179,11 @@
               "RelativeToolTip": "..\\DataAccessLayer\\Repositories\\ProductsRepository.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAcwC0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T12:20:27.882Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T12:20:27.882Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "ProductsService.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\Services\\ProductsService.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Services\\ProductsService.cs",
@@ -98,12 +191,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\Services\\ProductsService.cs",
               "ViewState": "AgIAAE0AAAAAAAAAAADgv1YAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T15:15:06.666Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T15:15:06.666Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "IProductsRepository.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
               "RelativeDocumentMoniker": "..\\DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
@@ -111,12 +203,11 @@
               "RelativeToolTip": "..\\DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAnwBAAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T12:02:22.744Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T12:02:22.744Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "IProductsService.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
@@ -124,12 +215,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T13:16:48.259Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T13:16:48.259Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "ProductApiEndpoints.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\ApiEndpoints\\ProductApiEndpoints.cs",
               "RelativeDocumentMoniker": "ApiEndpoints\\ProductApiEndpoints.cs",
@@ -137,12 +227,11 @@
               "RelativeToolTip": "ApiEndpoints\\ProductApiEndpoints.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T18:52:42.555Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T18:52:42.555Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\DependencyInjection.cs",
@@ -150,12 +239,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\DependencyInjection.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAwBMAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T15:11:47.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T15:11:47.114Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "ExceptionHandlingMiddleware.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\Middleware\\ExceptionHandlingMiddleware.cs",
               "RelativeDocumentMoniker": "Middleware\\ExceptionHandlingMiddleware.cs",
@@ -163,12 +251,11 @@
               "RelativeToolTip": "Middleware\\ExceptionHandlingMiddleware.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAADgvyYAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T19:30:53.634Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T19:30:53.634Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "ProductAddRequest.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
@@ -176,25 +263,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T13:00:47.3Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T13:00:47.3Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DependencyInjection.cs",
-              "DocumentMoniker": "D:\\Git\\MicroServices\\DataAccessLayer\\DependencyInjection.cs",
-              "RelativeDocumentMoniker": "..\\DataAccessLayer\\DependencyInjection.cs",
-              "ToolTip": "D:\\Git\\MicroServices\\DataAccessLayer\\DependencyInjection.cs",
-              "RelativeToolTip": "..\\DataAccessLayer\\DependencyInjection.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAASwBwAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T19:44:47.542Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\ProductsMicroservice.API\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -202,12 +275,11 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAUwBkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T14:58:51.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T14:58:51.631Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "ProductToProductResponseMappingProfile.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
@@ -215,12 +287,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAUwBUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T15:08:40.807Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T15:08:40.807Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "ProductUpdateRequestToProductMappingProfile.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\Mappers\\ProductUpdateRequestToProductMappingProfile.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Mappers\\ProductUpdateRequestToProductMappingProfile.cs",
@@ -228,12 +299,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\Mappers\\ProductUpdateRequestToProductMappingProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAmwBYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T15:06:11.312Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T15:06:11.312Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "ProductAddRequestToProductMappingProfile.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
@@ -241,12 +311,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAmwAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T15:00:42.702Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T15:00:42.702Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "ProductUpdateRequestValidator.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\Validators\\ProductUpdateRequestValidator.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Validators\\ProductUpdateRequestValidator.cs",
@@ -254,12 +323,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\Validators\\ProductUpdateRequestValidator.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAAwBEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T14:57:43.132Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T14:57:43.132Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 20,
               "Title": "ProductResponse.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\DTO\\ProductResponse.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\DTO\\ProductResponse.cs",
@@ -267,12 +335,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\DTO\\ProductResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T13:15:00.626Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T13:15:00.626Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 19,
               "Title": "ProductAddRequestValidator.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\Validators\\ProductAddRequestValidator.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\Validators\\ProductAddRequestValidator.cs",
@@ -280,12 +347,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\Validators\\ProductAddRequestValidator.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAmwBkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T12:57:51.346Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T12:57:51.346Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 21,
               "Title": "ProductUpdateRequest.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\DTO\\ProductUpdateRequest.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\DTO\\ProductUpdateRequest.cs",
@@ -293,12 +359,11 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\DTO\\ProductUpdateRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T13:12:37.189Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T13:12:37.189Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 22,
               "Title": "CategoryOptions.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\DTO\\CategoryOptions.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\DTO\\CategoryOptions.cs",
@@ -306,25 +371,23 @@
               "RelativeToolTip": "..\\BusinessLogicLayer\\DTO\\CategoryOptions.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAuwAgAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T13:03:27.352Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T13:03:27.352Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "BusinessLogicLayer",
+              "DocumentIndex": 23,
+              "Title": "BusinessLogicLayer.csproj",
               "DocumentMoniker": "D:\\Git\\MicroServices\\BusinessLogicLayer\\BusinessLogicLayer.csproj",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\BusinessLogicLayer.csproj",
               "ToolTip": "D:\\Git\\MicroServices\\BusinessLogicLayer\\BusinessLogicLayer.csproj",
               "RelativeToolTip": "..\\BusinessLogicLayer\\BusinessLogicLayer.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-23T12:56:44.686Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T12:56:44.686Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 24,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "D:\\Git\\MicroServices\\DataAccessLayer\\Context\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "..\\DataAccessLayer\\Context\\ApplicationDbContext.cs",
@@ -332,8 +395,7 @@
               "RelativeToolTip": "..\\DataAccessLayer\\Context\\ApplicationDbContext.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAADwvxkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T12:34:52.18Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-23T12:34:52.18Z"
             }
           ]
         }

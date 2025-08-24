@@ -724,9 +724,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Git\\Microservices\\eCommerce.API\\eCommerce.API.csproj",
+      "projectUniqueName": "D:\\Git\\MicroServices\\eCommerce.API\\eCommerce.API.csproj",
       "projectName": "eCommerce.API",
-      "projectPath": "D:\\Git\\Microservices\\eCommerce.API\\eCommerce.API.csproj",
+      "projectPath": "D:\\Git\\MicroServices\\eCommerce.API\\eCommerce.API.csproj",
       "packagesPath": "C:\\Users\\BAHULTYAGI\\.nuget\\packages\\",
       "outputPath": "D:\\Git\\Microservices\\eCommerce.API\\obj\\",
       "projectStyle": "PackageReference",
@@ -749,11 +749,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj": {
-              "projectPath": "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj"
+            "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj": {
+              "projectPath": "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj"
             },
-            "D:\\Git\\Microservices\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj": {
-              "projectPath": "D:\\Git\\Microservices\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj"
+            "D:\\Git\\MicroServices\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj": {
+              "projectPath": "D:\\Git\\MicroServices\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj"
             }
           }
         }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj": {}
+    "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj": {}
   },
   "projects": {
-    "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj": {
+    "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj",
+        "projectUniqueName": "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj",
         "projectName": "eCommerce.Core",
-        "projectPath": "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj",
+        "projectPath": "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj",
         "packagesPath": "C:\\Users\\BAHULTYAGI\\.nuget\\packages\\",
-        "outputPath": "D:\\Git\\Microservices\\eCommerce.Core\\obj\\",
+        "outputPath": "D:\\Git\\MicroServices\\eCommerce.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

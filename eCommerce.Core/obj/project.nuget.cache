@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "1La81GWbo4k=",
+  "dgSpecHash": "9Eu+0YyxpDI=",
   "success": true,
-  "projectFilePath": "D:\\Git\\Microservices\\eCommerce.Core\\eCommerce.Core.csproj",
+  "projectFilePath": "D:\\Git\\MicroServices\\eCommerce.Core\\eCommerce.Core.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\BAHULTYAGI\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\BAHULTYAGI\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
